@@ -9,8 +9,9 @@ title: Investigación
 
 ### Más allá del LTE: Evaluación del HCN y C₂H₂ como trazadores de truncamiento en discos altamente irradiados
 
-*Tesis de pregrado, colaboración XUE (JWST/MIRI). Director: Germán Chaparro. 2025–2026*
+*Tesis de pregrado. Director: Germán Chaparro. 2025–2026*
 
+Mi tesis de pregrado, dentro de la colaboración XUE, usa modelos termoquímicos (ProDiMo) y espectros sintéticos de JWST/MIRI (FLiTs) para evaluar si el HCN y el C₂H₂ siguen trazando el truncamiento del disco cuando no se asume equilibrio termodinámico local.
 
 La mayoría de las estrellas nacen en cúmulos densos. Allí, estrellas masivas de tipo O y B bañan a sus vecinas con radiación ultravioleta intensa. Esta radiación puede fotoevaporar las regiones externas de los discos protoplanetarios y truncarlos, es decir, reducir su tamaño. Mi tesis se enmarca en la colaboración XUE (eXtreme UV Environments), que estudia con el telescopio espacial James Webb discos en NGC 6357, una de las regiones más extremas de la Vía Láctea. Me centro en XUE 1, un disco expuesto a un campo de radiación cerca de cien mil veces más intenso que el del medio interestelar local.
 

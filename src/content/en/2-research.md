@@ -9,7 +9,9 @@ title: Research
 
 ### Beyond LTE: Evaluation of HCN and C₂H₂ as truncation tracers in highly irradiated protoplanetary disks
 
-*Undergraduate thesis, XUE collaboration (JWST/MIRI). Advisor: Germán Chaparro. 2025–2026*
+*Undergraduate thesis. Advisor: Germán Chaparro. 2025–2026*
+
+My undergraduate thesis, within the XUE collaboration, uses thermochemical models (ProDiMo) and synthetic JWST/MIRI spectra (FLiTs) to test whether HCN and C₂H₂ still trace disk truncation when local thermodynamic equilibrium is not assumed.
 
 Most stars are born in dense clusters, where massive O- and B-type stars bathe their neighbours in intense ultraviolet radiation. This radiation can photoevaporate the outer regions of protoplanetary disks and truncate them, that is, reduce their size. My thesis is part of the XUE collaboration (eXtreme UV Environments), which uses the James Webb Space Telescope to study disks in NGC 6357, one of the most extreme star-forming regions in the Milky Way. I focus on XUE 1, a disk exposed to a radiation field roughly a hundred thousand times stronger than that of the local interstellar medium.
 

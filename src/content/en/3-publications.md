@@ -8,7 +8,7 @@ title: Publications & talks
 
 - **XUE. ProDiMo models of internally and externally irradiated planet-forming disks around 0.3–4.0 M☉ stars (The IRIS project I)**\
   Frediani, J., Getman, K. V., Woitke, P., et al., including **Rodríguez, S.** (14th of 21 authors)\
-  *Submitted to Astronomy & Astrophysics, 2026.* [arXiv:2609.08621](https://arxiv.org/abs/2609.08621)
+  *Submitted to Astronomy & Astrophysics (under review).* [arXiv:2609.08621](https://arxiv.org/abs/2609.08621)
 
 ### Talks & posters
 
